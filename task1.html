@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>E-commerce</title>
+  </head>
+  <body>
+    <form action="" method="post">
+      <!-- Name -->
+      <label for="name">Full Name:</label><br />
+      <input
+        type="text"
+        id="name"
+        name="name"
+        required
+        placeholder="ABU Sayem"
+      /><br /><br />
+
+      <!-- Age -->
+      <label for="age">Age:</label><br />
+      <input
+        type="number"
+        id="age"
+        name="age"
+        min="0"
+        max="120"
+        required
+        placeholder="25"
+      /><br /><br />
+
+      <!-- Gender -->
+      <fieldset>
+        <legend>Gender:</legend>
+        <input
+          type="radio"
+          id="gender_male"
+          name="gender"
+          value="male"
+          required
+        />
+        <label for="gender_male">Male</label>
+
+        <input type="radio" id="gender_female" name="gender" value="female" />
+        <label for="gender_female">Female</label>
+
+        <input type="radio" id="gender_other" name="gender" value="other" />
+        <label for="gender_other">Other</label>
+      </fieldset>
+      <br />
+
+      <!-- Hobby -->
+      <label for="hobby">Hobby (choose one or more):</label><br />
+      <input type="checkbox" id="hobby_reading" name="hobby" value="reading" />
+      <label for="hobby_reading">Reading</label>
+
+      <input
+        type="checkbox"
+        id="hobby_shopping"
+        name="hobby"
+        value="shopping"
+      />
+      <label for="hobby_shopping">Shopping</label>
+
+      <input type="checkbox" id="hobby_sports" name="hobby" value="sports" />
+      <label for="hobby_sports">Sports</label>
+
+      <input type="checkbox" id="hobby_other" name="hobby" value="other" />
+      <label for="hobby_other">Other</label>
+      <br /><br />
+
+      <!-- Address -->
+      <label for="address">Address:</label><br />
+      <textarea
+        id="address"
+        name="address"
+        rows="3"
+        cols="40"
+        placeholder="Street, City, Country"
+        required
+      ></textarea>
+      <br /><br />
+
+      <!-- Email -->
+      <label for="email">Email:</label><br />
+      <input
+        type="email"
+        id="email"
+        name="email"
+        required
+        placeholder="you@example.com"
+      />
+      <br /><br />
+
+      <!-- Password -->
+      <label for="password">Password:</label><br />
+      <input
+        type="password"
+        id="password"
+        name="password"
+        required
+        minlength="6"
+        placeholder="Enter a secure password"
+      />
+      <br /><br />
+
+      <!-- Buttons -->
+      <button type="submit">Submit</button>
+      <button type="reset">Reset</button>
+    </form>
+  </body>
+</html>
